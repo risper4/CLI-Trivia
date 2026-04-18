@@ -26,6 +26,8 @@ const questions = [
         options : ['A. Array', 'B. Object', 'C. Function', 'D. Promise'],
         answer : ['C']
     }
+
+   
 ]
 
 
@@ -46,6 +48,14 @@ function askQuestion(qst){
                 resolve(null)
             }
         }, timeLimit * 1000)
+
+      const yourAnswer = readline.question('Your answer :')
+
+      if(!answered){
+        clearTimeout(timer)
+      }else if(answered = true){
+        resolve(yourAnswer)
+      }
     })
 }
 
